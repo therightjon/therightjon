@@ -1,4 +1,4 @@
-# 👋🏾 Hey, I'm Jonathan Steen
+# 👋🏾 Hey, I'm Jon Steen
 
 **IT Specialist · Systems Administrator · Full-Stack Developer · AI Engineer**
 
