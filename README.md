@@ -36,7 +36,7 @@ I build scalable tools, automate workflows, and develop full-stack applications 
 
 ---
 
-## 🏗 Selected Projects
+## 🏗 Current Projects
 
 ### **OnBoardPro (UAB OBGYN)**  
 A full-stack onboarding and workflow automation platform with dashboards, notifications, task management, and Power Platform integrations.
