@@ -54,6 +54,7 @@ Developed and modernized WordPress, Joomla, and headless Vue-based sites for ent
 
 ## 📜 Certifications
 
+- Google Certified: Generative AI Leader
 - Microsoft Certified: AI Engineer Associate  
 - Microsoft Certified: Azure AI Fundamentals  
 - Microsoft Certified: Power Platform Fundamentals  
